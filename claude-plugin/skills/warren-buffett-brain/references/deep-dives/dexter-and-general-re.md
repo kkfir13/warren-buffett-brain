@@ -24,4 +24,4 @@ That combination illustrates why the evaluation of a target business and the eva
 
 **Limitations:** Quantifying total economic losses requires all transaction-date assumptions, subsequent changes in Berkshire's value and taxes. The documented $6 billion figure is a 2016 historical comparison.
 
-**Original sources:** [2016 letter, “What We Hope to Accomplish”](https://www.berkshirehathaway.com/letters/2016ltr.pdf) · [1998 General Re announcement](https://www.berkshirehathaway.com/news/jun1998.html).
+**Original sources:** 2016 letter, “What We Hope to Accomplish” (source: `letter-2016`) · 1998 General Re announcement (source: `berkshire-gen-re-1998`).

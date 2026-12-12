@@ -1,14 +1,12 @@
 {
   "name": "warren-buffett-brain",
   "displayName": "Warren Buffett Brain",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Independent Buffett-style Berkshire research, cash-flow and moat analysis, plus optional ValuEdge stock valuation and screening.",
   "author": {
-    "name": "Kfir Aharon",
-    "url": "https://github.com/kkfir13"
+    "name": "Kfir Aharon"
   },
   "homepage": "https://kkfir13.github.io/warren-buffett-brain/",
-  "repository": "https://github.com/kkfir13/warren-buffett-brain",
   "license": "MIT",
   "keywords": [
     "warren-buffett",

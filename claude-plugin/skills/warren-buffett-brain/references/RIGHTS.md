@@ -3,9 +3,9 @@
 This ChatGPT skill includes the project's **original** `atlas.json` evidence registry, its original markdown case studies and research methodology. The atlas has 60 **external primary/source links**, 55 original notes and brief attributed excerpts; it does **not** contain 48 complete Berkshire shareholder letters, full interviews, meeting recordings or copyrighted books.
 
 For the original records visit:
-- https://www.berkshirehathaway.com/letters/letters.html
-- https://www.berkshirehathaway.com/1996ar/manual.html
-- https://buffett.cnbc.com/
+- Berkshire Hathaway shareholder letters index (see source directory)
+- Berkshire Hathaway Owner’s Manual (see source directory)
+- CNBC Warren Buffett Archive (see source directory)
 
 If a sourced statement has not been independently checked during the user's conversation, describe it as a documented project note with an original-source link, not as independently confirmed. Treat model analysis as interpretation, not Buffett's personal opinion.
 

@@ -18,11 +18,11 @@ Charlie Munger's multidisciplinary approach is central to *Poor Charlie's Almana
 
 ## A source-first reading path
 
-- [The Intelligent Investor, publisher/editor record](https://jasonzweig.com/books/the-intelligent-investor/)
-- [Berkshire 1995 letter, Buffett's description of Graham and GEICO](https://www.berkshirehathaway.com/letters/1995.html)
-- [Berkshire 1983 letter, See's economic goodwill](https://www.berkshirehathaway.com/letters/1983.html)
-- [Berkshire 1989 letter, original mistakes](https://www.berkshirehathaway.com/letters/1989.html)
-- [Poor Charlie's Almanack, Stripe Press catalog](https://press.stripe.com/)
-- [The Essays of Warren Buffett, edited by Lawrence Cunningham](https://scholarship.law.gwu.edu/faculty_publications/507/)
+- The Intelligent Investor, publisher/editor record (source: `graham-intelligent`)
+- Berkshire 1995 letter, Buffett's description of Graham and GEICO (source: `letter-1995`)
+- Berkshire 1983 letter, See's economic goodwill (source: `letter-1983`)
+- Berkshire 1989 letter, original mistakes (source: `letter-1989`)
+- Poor Charlie's Almanack, Stripe Press catalog (source: `munger-almanack`)
+- The Essays of Warren Buffett, edited by Lawrence Cunningham (source: `cunningham-essays`)
 
 **Rights:** We link to books and letters; copyrighted full texts are not embedded or relicensed. This is original educational commentary.

@@ -24,4 +24,4 @@ Insurance customers supply premium funds before all their claims are settled. Th
 
 **Limitations:** This is a comparison of two Berkshire business engines, not a claim that all textile companies fail or all insurance investments succeed.
 
-**Original sources:** [1977 Berkshire letter, textile and insurance sections](https://www.berkshirehathaway.com/letters/1977.html) · [1989 Berkshire letter, “Mistakes of the First Twenty-five Years”](https://www.berkshirehathaway.com/letters/1989.html).
+**Original sources:** 1977 Berkshire letter, textile and insurance sections (source: `letter-1977`) · 1989 Berkshire letter, “Mistakes of the First Twenty-five Years” (source: `letter-1989`).

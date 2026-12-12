@@ -24,4 +24,4 @@ To evaluate an analogous investment, separate security payoffs from the issuer's
 
 **Limitations:** Later outcomes require later filings. A crisis opportunity is not proof that all crisis investments will succeed.
 
-**Original sources:** [Goldman Sachs SEC Form 8-K](https://www.sec.gov/Archives/edgar/data/886982/000095012308011720/y71480e8vk.htm) · [Filed announcement](https://www.sec.gov/Archives/edgar/data/886982/000095012308011720/y71480exv3w1.htm).
+**Original sources:** Goldman Sachs SEC Form 8-K (source: `sec-goldman-2008`) · Filed announcement (source: `sec-goldman-release-2008`).

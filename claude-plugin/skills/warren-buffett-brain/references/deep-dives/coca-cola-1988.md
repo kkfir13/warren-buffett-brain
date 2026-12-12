@@ -24,4 +24,4 @@ This is an essential research discipline: the price of a share is not the same a
 
 **Limitations:** The $1.024 billion is a historical 1989 cost-basis figure. Do not treat it as today's Berkshire ownership or today's valuation of Coca-Cola.
 
-**Original sources:** [1989 Berkshire letter](https://www.berkshirehathaway.com/letters/1989.html) · [1991 Berkshire letter](https://www.berkshirehathaway.com/letters/1991.html).
+**Original sources:** 1989 Berkshire letter (source: `letter-1989`) · 1991 Berkshire letter (source: `letter-1991`).
