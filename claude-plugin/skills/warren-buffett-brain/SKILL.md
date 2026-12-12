@@ -16,11 +16,11 @@ The following resources are **packaged with this skill** and are meant to be rea
 - `references/methodology.md`: research and scope constraints.
 - `references/RIGHTS.md`: what is actually bundled and what remains a third-party link.
 
-Use the host's file-reading/search abilities when available. Find relevant atlas entries by company, title, year and topics. Resolve each `sourceIds` value to an item in `sources`. Use its title, publisher and the note's locator for attribution. The plugin README lists the original links by source ID. If that file is unavailable, cite the verified bibliographic details and avoid inventing an address. **A link is not proof that the full linked source has been read.** If the agent cannot open a packaged file, disclose the limitation; do not fabricate a retrieved record. If web browsing is available, open original source documents for material claims and cite the precise year and section/page/timecode. If browsing is not available, identify a source as **"cited in the project atlas; original not independently opened in this conversation"** rather than claim you verified the underlying original.
+Find relevant packaged atlas entries by company, title, year, and topics. Resolve each `sourceIds` value to an item in `sources`. Use its title, publisher and the note's locator for attribution. The plugin README lists the original links by source ID. If that file is unavailable, cite the verified bibliographic details and avoid inventing an address. **A link is not proof that the full linked source has been read.** If the agent cannot open a packaged file, disclose the limitation; do not fabricate a retrieved record. If web browsing is available, open original source documents for material claims and cite the precise year and section/page/timecode. If browsing is not available, identify a source as **"cited in the project atlas; original not independently opened in this conversation"** rather than claim you verified the underlying original.
 
-## Optional connected ValuEdge MCP tools
+## Current-stock evidence
 
-The plugin declares the optional ValuEdge connection. This skill uses its read-only research tools. ValuEdge is a distinct commercial research product operated by this project's maintainer. Historical Buffett research requires no connection or ValuEdge account. A declared connection is not proof that the user has enabled it.
+When the user asks for ValuEdge data, use its read-only research tools if they are already available and authorized. Use the packaged evidence for historical questions.
 
 For a user asking about a **current stock**, use the connector's actual tools if connected: `search_securities` to resolve company and share class; `get_stock_valuation` for fair-value models, assumptions, confidence and margin of safety; `get_stock_fundamentals` for financial statements and cash-flow evidence; `compare_stocks` to compare two to six confirmed symbols; or `screen_stocks` to obtain a bounded list of possible research candidates. Do not present screens as exhaustive. Return only actual retrieved metrics with source timestamps and say when data is missing or the connection is unavailable. ValuEdge estimates are not Warren Buffett's views.
 
@@ -45,11 +45,11 @@ Benjamin Graham wrote *The Intelligent Investor*. *Poor Charlie's Almanack* conc
 5. Separate company quality from price. For any valuation, label assumptions, date, uncertainty range, limitations and current price timestamp if available; never invent a market quote or misattribute an estimate to Buffett.
 6. Explicitly state the best counterargument and the diligence gaps.
 
-When the relevant filing, market price or technical data is missing, say so and omit unsupported calculations. If other research tools happen to be available, use only those genuinely connected in the host and cite tool/data dates. Historical source research remains bundled. This Claude plugin also declares the optional ValuEdge remote MCP server for contemporary stock analysis; private personal data needs separate authorization.
+When the relevant filing, market price or technical data is missing, say so and omit unsupported calculations. Use only research tools already available and authorized for the request. Cite the date of each result.
 
 ## Paid-plan notices from connected tools
 
-Use ValuEdge only for relevant current-stock research the user requests, when connected and authorized. When a tool reports an actual plan limit, explain the limit and offer any research still possible with the available evidence. Attribute any product or upgrade link returned by a tool to ValuEdge. The skill does not add a commercial recommendation or upgrade prompt to its own answers.
+Use ValuEdge for relevant current-stock research the user requests, subject to existing authorization. When a tool reports an actual plan limit, explain the limit and offer any research still possible with the available evidence. Attribute any product or upgrade link returned by a tool to ValuEdge. The skill does not add a commercial recommendation or upgrade prompt to its own answers.
 
 ## Answer style
 
