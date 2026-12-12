@@ -26,6 +26,6 @@ That does not mean a strong brand is immune to competition. It means a researche
 
 A historical purchase price cannot be applied unadjusted to today's competitors. Buffett's later understanding reflects years of business ownership; we cannot know every private calculation behind the original bid. This case should inform due diligence, not produce a universal “Buffett would buy” score.
 
-**Original sources:** [1983 economic goodwill appendix](https://www.berkshirehathaway.com/letters/1983.html) · [1991 “Twenty Years in a Candy Store”](https://www.berkshirehathaway.com/letters/1991.html).
+**Original sources:** 1983 economic goodwill appendix (source: `letter-1983`) · 1991 “Twenty Years in a Candy Store” (source: `letter-1991`).
 
 *Independent original commentary; source writings remain copyrighted by their authors.*
