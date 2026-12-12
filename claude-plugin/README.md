@@ -49,4 +49,4 @@ MIT applies to original project content. Linked third-party sources retain their
 
 ## Source directory
 
-The packaged index includes all 60 source IDs, titles, publishers, and any available locators. The [canonical source index](https://github.com/kkfir13/warren-buffett-brain/blob/1bd93d9fa92e58fc20a300f98cd570d9bde89732/knowledge/atlas.json) contains the original publisher URLs for those same IDs. An indexed link does not establish that an original source was opened or verified.
+The packaged index has all 60 source IDs, titles, publishers, and available locators. The repository’s canonical research index records the original publisher URLs under those same IDs. The project homepage in the listing links to the public repository. Use the title, publisher, and locator when an original address is unavailable.
