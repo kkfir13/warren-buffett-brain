@@ -11,12 +11,12 @@ Use this skill for questions about Buffett, Berkshire Hathaway, See's Candies, G
 
 The following resources are **packaged with this skill** and are meant to be read by the host when available. Historical research works without a ValuEdge account or connection.
 
-- `references/atlas.json`: 55 original evidence notes and metadata for 60 sources with `id`, `kind`, `year`, `sourceIds`, `locator`, `evidence`, `interpretation`, `limitations`, `verification`, `rights` fields. Match the source IDs in `sources` to the source directory in the plugin README when available.
+- `references/atlas.json`: 55 original evidence notes and metadata for 60 sources with `id`, `kind`, `year`, `sourceIds`, `locator`, `evidence`, `interpretation`, `limitations`, `verification`, `rights` fields. The same source IDs identify the original links in the public project index.
 - `references/deep-dives/`: eight original case studies; open the matching study before a detailed deal answer.
 - `references/methodology.md`: research and scope constraints.
 - `references/RIGHTS.md`: what is actually bundled and what remains a third-party link.
 
-Find relevant packaged atlas entries by company, title, year, and topics. Resolve each `sourceIds` value to an item in `sources`. Use its title, publisher and the note's locator for attribution. The plugin README lists the original links by source ID. If that file is unavailable, cite the verified bibliographic details and avoid inventing an address. **A link is not proof that the full linked source has been read.** If the agent cannot open a packaged file, disclose the limitation; do not fabricate a retrieved record. If web browsing is available, open original source documents for material claims and cite the precise year and section/page/timecode. If browsing is not available, identify a source as **"cited in the project atlas; original not independently opened in this conversation"** rather than claim you verified the underlying original.
+Find relevant packaged atlas entries by company, title, year, and topics. Resolve each `sourceIds` value to an item in `sources`. Use its title, publisher and the note's locator for attribution. The public project index lists the original links by source ID. If you cannot access it, cite the available bibliographic details and avoid inventing an address. **A link is not proof that the full linked source has been read.** If the agent cannot open a packaged file, disclose the limitation; do not fabricate a retrieved record. If web browsing is available, open original source documents for material claims and cite the precise year and section/page/timecode. If browsing is not available, identify a source as **"cited in the project atlas; original not independently opened in this conversation"** rather than claim you verified the underlying original.
 
 ## Current-stock evidence
 
